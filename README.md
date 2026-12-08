@@ -2,9 +2,9 @@
 
 Smart alarm for iPhone and Apple Watch that wakes the user during light sleep, using on-device machine learning.
 
-![Ninety on Apple Watch](docs/ninety.png)
-
 `SwiftUI` `Core ML` `HealthKit` `Core Motion` `WatchConnectivity` `watchOS` `iOS 17+`
+
+![Ninety on Apple Watch](docs/ninety.png)
 
 ## Overview
 
@@ -69,3 +69,7 @@ This project was developed by a team of 5 people during Apple Foundation 2026 S1
 - Giulia Colucci
 - Michele Vassallo
 - Cristian Spata
+
+## License
+
+This project is licensed under the MIT License. For more details, see the [LICENSE](LICENSE) file.
