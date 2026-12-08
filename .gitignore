@@ -1,0 +1,8 @@
+.DS_Store
+build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+
+# Registrazioni Sleep-Accel e risultati locali dell'elaborazione Python
+/DataProcessing/dati/*
