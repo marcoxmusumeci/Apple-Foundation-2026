@@ -4,7 +4,7 @@ Smart alarm for iPhone and Apple Watch that wakes the user during light sleep, u
 
 `SwiftUI` `Core ML` `HealthKit` `Core Motion` `WatchConnectivity` `watchOS` `iOS 17+`
 
-![Ninety on Apple Watch](docs/ninety.png)
+![Ninety on Apple Watch](docs/ninetywatch.png)
 
 ## Overview
 
